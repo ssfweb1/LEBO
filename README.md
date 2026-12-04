@@ -1,13 +1,14 @@
-# LEBO Services & Solutions — V3
+# LEBO Services & Solutions — V3 prototype
 
-Static HTML/CSS/JavaScript site in German, English and Arabic (RTL).
+Static HTML/CSS/JavaScript website, multilingual German/English/Arabic, Arabic RTL, service cards, request form draft and separate legal template pages.
 
-## Upload / deployment
-Upload the full contents of this folder to the repository root; preserve the `assets` folder. `index.html` should be at root.
+## Deployment
+Upload the contents of this folder to the root of the GitHub repository. `index.html` must be at the repository root. For Cloudflare Pages static deployment, use no framework and the root folder as output.
 
-## Current configuration
-- The currently available contact email is `ecpw2018@outlook.com`.
-- WhatsApp and phone links are a prototype and remain disabled until a verified business phone number is added to `BUSINESS_PHONE` in `script.js`.
-- Service and hero images are locally bundled, generated images without people.
-- Request form does not upload or store data or images; selected photos must be attached manually to the outgoing email.
-- Legal notice and privacy pages are removed from this draft, as requested. Before production in Germany, legal/privacy requirements must be reviewed and implemented.
+## Important configuration before production
+- Set `BUSINESS_PHONE` in `script.js` to the confirmed business number in international digits-only format. Until configured, WhatsApp/phone sending is intentionally disabled.
+- Service-card images are remote assets and still require visual inspection for content, licensing, and loading. Network access was unavailable during this revision, so image contents could not be verified or downloaded locally.
+- Complete `impressum.html` and `datenschutz.html` with actual company details and legal review.
+- Configure verified company contact details before launch; none are assumed in the site.
+- Contact form does not upload/store form data or photos. Email opens a mailto draft; selected photos must be manually attached. WhatsApp/phone require configured company number.
+- Check language translations and image content on devices before public launch.
