@@ -30,21 +30,71 @@
 <article><small>02</small><h3 data-i18n="step2">Anfrage ausfüllen</h3><p data-i18n="step2p">Teilen Sie uns Ihre Kontaktdaten und die wichtigsten Details mit.</p></article>
 <article><small>03</small><h3 data-i18n="step3">Kontaktweg wählen</h3><p data-i18n="step3p">Senden Sie Ihre Anfrage per WhatsApp oder E-Mail oder rufen Sie uns an.</p></article>
 </div></div></section>
-<section class="section dark" id="booking"><div class="wrap bookgrid"><div><p class="eyebrow" data-i18n="bookingEyebrow">SERVICEANFRAGE</p><h2 data-i18n="bookingTitle">Was können wir für Sie tun?</h2><p class="muted" data-i18n="bookingText">Füllen Sie das Formular aus und wählen Sie anschließend, wie Sie LEBO kontaktieren möchten.</p>
-<div class="direct"><a href="tel:+4917641080880">☎ <span><small data-i18n="phone">Telefon</small><b>+49 176 41080880</b></span></a><a href="mailto:ecpw2018@outlook.com">✉ <span><small data-i18n="email">E-Mail</small><b>ecpw2018@outlook.com</b></span></a></div></div>
-<form id="booking-form"><div class="fields">
-<label><span data-i18n="name">Vollständiger Name *</span><input name="name" required maxlength="100" autocomplete="name"></label>
-<label><span data-i18n="phoneNumber">Telefonnummer *</span><input name="phone" required maxlength="30" type="tel" autocomplete="tel"></label>
-<label><span data-i18n="emailOptional">E-Mail (optional)</span><input name="email" type="email" maxlength="120" autocomplete="email"></label>
-<label><span data-i18n="serviceNeeded">Gewünschte Leistung *</span><select name="service" id="service-select" required><option value="" data-i18n="choose">Bitte auswählen</option><option value="cleaning">Reinigung</option><option value="moving">Umzug</option><option value="painting">Malerarbeiten</option><option value="flooring">Bodenarbeiten</option><option value="home">Hausservice</option><option value="renovation">Renovierung</option><option value="car">Autoreinigung</option><option value="trade">Handel &amp; Import/Export</option></select></label>
-<label class="full"><span data-i18n="location">Ort / Adresse *</span><input name="location" required maxlength="160" autocomplete="street-address"></label>
-<label class="full"><span data-i18n="details">Details Ihrer Anfrage *</span><textarea name="details" required maxlength="2500" rows="5"></textarea></label></div>
-<p class="note" data-i18n="optionalImages">Bilder sind nicht erforderlich. Sie können diese später direkt über WhatsApp oder als E-Mail-Anhang senden.</p>
-<fieldset><legend data-i18n="method">Wie möchten Sie Kontakt aufnehmen? *</legend><label><input type="radio" name="method" value="whatsapp" checked> WhatsApp</label><label><input type="radio" name="method" value="email"> <span data-i18n="email">E-Mail</span></label><label><input type="radio" name="method" value="phone"> <span data-i18n="phone">Telefon</span></label></fieldset>
-<label class="consent"><input type="checkbox" name="consent" required><span data-i18n="consent">Ich bin damit einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage verwendet werden. *</span></label>
-<button class="btn gold submit" type="submit" data-i18n="submit">Anfrage fortsetzen</button><p id="status" role="status" aria-live="polite"></p>
-<p class="note" data-i18n="privacyNote">Bitte senden Sie keine sensiblen persönlichen Daten über dieses Formular.</p></form></div></section>
+<section class="section dark booking-section" id="booking">
+<div class="wrap">
+  <div class="booking-heading">
+    <p class="eyebrow" data-i18n="bookingEyebrow">SERVICEANFRAGE</p>
+    <h2 data-i18n="bookingTitle">Was können wir für Sie tun?</h2>
+    <p data-i18n="bookingText">Beschreiben Sie kurz, was Sie benötigen. Wir freuen uns auf Ihre Anfrage.</p>
+  </div>
+  <div class="bookgrid">
+    <aside class="booking-aside">
+      <div class="aside-card">
+        <span class="aside-number">01</span>
+        <h3 data-i18n="bookingAsideTitle">Ihre Anfrage. Ihr Kontaktweg.</h3>
+        <p data-i18n="bookingAsideText">Geben Sie die wichtigsten Informationen ein und wählen Sie anschließend WhatsApp, E-Mail oder Telefon.</p>
+      </div>
+      <div class="direct">
+        <a href="tel:+4917641080880"><span class="direct-icon">☎</span><span><small data-i18n="phone">Telefon</small><b>+49 176 41080880</b></span><span class="direct-arrow">↗</span></a>
+        <a href="mailto:ecpw2018@outlook.com"><span class="direct-icon">✉</span><span><small data-i18n="email">E-Mail</small><b>ecpw2018@outlook.com</b></span><span class="direct-arrow">↗</span></a>
+      </div>
+      <p class="aside-note" data-i18n="bookingAsideNote">Ihre Bilder bleiben bei Ihnen. Sie können sie später direkt in WhatsApp oder Ihrer E-Mail hinzufügen.</p>
+    </aside>
+    <form id="booking-form" class="booking-form">
+      <div class="form-topline"><span data-i18n="formSectionTitle">Anfragedetails</span><small data-i18n="requiredNote">* Pflichtfelder</small></div>
+      <div class="fields">
+        <label><span data-i18n="name">Vollständiger Name *</span><input name="name" required maxlength="100" autocomplete="name" placeholder=" "></label>
+        <label><span data-i18n="phoneNumber">Telefonnummer *</span><input name="phone" required maxlength="30" type="tel" autocomplete="tel" placeholder=" "></label>
+        <label><span data-i18n="emailOptional">E-Mail (optional)</span><input name="email" type="email" maxlength="120" autocomplete="email" placeholder=" "></label>
+        <label><span data-i18n="serviceNeeded">Gewünschte Leistung *</span><select name="service" id="service-select" required><option value="" data-i18n="choose">Bitte auswählen</option><option value="cleaning">Reinigung</option><option value="moving">Umzug</option><option value="painting">Malerarbeiten</option><option value="flooring">Bodenarbeiten</option><option value="home">Hausservice</option><option value="renovation">Renovierung</option><option value="car">Autoreinigung</option><option value="trade">Handel &amp; Import/Export</option></select></label>
+        <label class="full"><span data-i18n="location">Ort / Adresse *</span><input name="location" required maxlength="160" autocomplete="street-address" placeholder=" "></label>
+        <label class="full"><span data-i18n="details">Cleaning details / Details Ihrer Anfrage *</span><textarea name="details" required maxlength="2500" rows="5" placeholder=" "></textarea></label>
+      </div>
+      <div class="upload-area">
+        <div class="upload-copy"><strong data-i18n="addPhoto">Add photo</strong><small data-i18n="photoOptional">Optional · JPG, PNG or WEBP · Max. 8 MB per image</small></div>
+        <label class="upload-button" for="request-photos"><span aria-hidden="true">＋</span><span data-i18n="choosePhotos">Choose photos</span></label>
+        <input id="request-photos" name="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden>
+        <div id="photo-list" class="photo-list" aria-live="polite" data-i18n="noPhotos">No photos selected</div>
+        <p class="upload-hint" data-i18n="photoHint">Photos are optional. This website does not upload or store files. Attach them manually after WhatsApp or email opens.</p>
+      </div>
+      <fieldset class="contact-methods">
+        <legend data-i18n="method">Choose your preferred contact method *</legend>
+        <div class="method-options">
+          <label class="method-option"><input type="radio" name="method" value="whatsapp" checked><span class="method-symbol">◉</span><span><b>WhatsApp</b><small data-i18n="whatsappHint">Send your request in chat</small></span></label>
+          <label class="method-option"><input type="radio" name="method" value="email"><span class="method-symbol">✉</span><span><b data-i18n="email">E-Mail</b><small data-i18n="emailHint">Open a prepared email</small></span></label>
+          <label class="method-option"><input type="radio" name="method" value="phone"><span class="method-symbol">☎</span><span><b data-i18n="phone">Telefon</b><small data-i18n="phoneHint">Call LEBO directly</small></span></label>
+        </div>
+      </fieldset>
+      <label class="consent"><input type="checkbox" name="consent" required><span data-i18n="consent">Ich bin damit einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage verwendet werden. *</span></label>
+      <button class="btn gold submit" type="submit"><span data-i18n="submit">Anfrage fortsetzen</span><span aria-hidden="true">↗</span></button>
+      <p id="status" role="status" aria-live="polite"></p>
+      <p class="note" data-i18n="privacyNote">Bitte senden Sie keine sensiblen persönlichen Daten über dieses Formular.</p>
+    </form>
+  </div>
+</div>
+</section>
 <section class="contactbar" id="contact"><div class="wrap contactrow"><h2 data-i18n="contactTitle">Wir freuen uns auf Ihre Anfrage.</h2><div class="actions"><a class="btn black" href="https://wa.me/4917641080880" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><a class="btn light" href="mailto:ecpw2018@outlook.com">E-Mail ↗</a><a class="btn light" href="tel:+4917641080880" data-i18n="call">Anrufen ↗</a></div></div></section>
 </main>
-<footer><div class="wrap foot"><a class="brand" href="#home"><img src="assets/logo-lebo.jpg" alt=""><span><b>LEBO</b><small>SERVICES &amp; SOLUTIONS</small></span></a><p>Ein Service. Viele Lösungen.</p><div><a href="https://linktr.ee/LEBO15" target="_blank" rel="noopener noreferrer">Social Media ↗</a><a href="mailto:ecpw2018@outlook.com">ecpw2018@outlook.com</a><a href="tel:+4917641080880">+49 176 41080880</a></div><small>© <span id="year"></span> LEBO Services &amp; Solutions</small></div></footer>
+<footer class="site-footer">
+<div class="wrap footer-main">
+  <div class="footer-brand-block">
+    <a class="brand" href="#home"><img src="assets/logo-lebo.jpg" alt="LEBO Services & Solutions"><span><b>LEBO</b><small>SERVICES &amp; SOLUTIONS</small></span></a>
+    <p data-i18n="footerTagline">Ein Service. Viele Lösungen.</p>
+  </div>
+  <div class="footer-column"><h3 data-i18n="footerNavigation">Navigation</h3><a href="#home" data-i18n="home">Startseite</a><a href="#about" data-i18n="about">Über uns</a><a href="#services" data-i18n="services">Leistungen</a><a href="#booking" data-i18n="request">Service anfragen</a></div>
+  <div class="footer-column"><h3 data-i18n="footerContact">Kontakt</h3><a href="tel:+4917641080880">+49 176 41080880</a><a href="mailto:ecpw2018@outlook.com">ecpw2018@outlook.com</a><a href="https://wa.me/4917641080880" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div>
+  <div class="footer-column"><h3 data-i18n="footerFollow">Folgen Sie uns</h3><a href="https://linktr.ee/LEBO15" target="_blank" rel="noopener noreferrer">Social Media ↗</a><p data-i18n="footerSocialNote">Weitere Kanäle werden hier ergänzt.</p></div>
+</div>
+<div class="wrap footer-bottom"><small>© <span id="year"></span> LEBO Services &amp; Solutions</small><a href="#home" data-i18n="backTop">Zurück nach oben ↑</a></div>
+</footer>
 </body></html>

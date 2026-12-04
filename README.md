@@ -2,17 +2,29 @@
 
 Static multilingual website for Cloudflare Pages.
 
-## Deploy
-Upload the contents of this folder to the root of your GitHub repository. In Cloudflare Pages choose **None** as framework preset, leave build command empty, and set build output directory to `/` (repository root).
+## Features
+- German, English and Arabic with RTL support
+- Eight service cards with locally hosted images and the supplied LEBO logo
+- Responsive navigation, upgraded enquiry form and structured contact/navigation footer
+- Optional photo selection (JPG, PNG, WEBP; max 8 MB each)
+- WhatsApp, email and phone contact choices
+- No backend, database, file upload or server-side file storage
 
-## Contact settings
+## Contact configuration
 WhatsApp: +49 176 41080880 (`4917641080880`)
 Phone: +49 176 41080880
-Email: ecpw2018@outlook.com
+Email: `ecpw2018@outlook.com`
 
-Update `PHONE` and `EMAIL` in `script.js` if details change.
+Update `PHONE` and `EMAIL` in `script.js` if details change, and update visible contact links in `index.html`.
 
-## Form behavior
-WhatsApp opens a prefilled message; customer sends it and can attach images in WhatsApp. Email opens a prefilled email; customer attaches images manually. Phone opens the dialer; form contents are not transferred during a call. Images are optional and are not uploaded by this website. There is no backend or database.
+## Form behavior and photo privacy
+- WhatsApp opens a prefilled text message. The visitor reviews and sends it; selected photos must be attached manually in WhatsApp.
+- Email opens a prefilled email. Selected photos must be attached manually in the email application.
+- Phone opens the dialer. Form contents are not transferred during a phone call.
+- Photo selection is optional. The browser only displays the selected file names and includes those names in the prepared message. It does not upload or store the actual files.
+- There is no backend or database.
 
-Before public launch, confirm contact details and add appropriate German-market legal and privacy disclosures. This build intentionally omits those pages at the owner's request.
+## Cloudflare Pages deployment
+Upload the contents of this folder to the root of a GitHub repository. In Cloudflare Pages select framework preset `None`, leave build command empty, and set build output directory to `/` (repository root).
+
+Before public launch, confirm all contact details and add the required German-market legal and privacy disclosures based on the actual business and data handling.
